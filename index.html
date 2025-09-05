@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bright Future School</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .hero {
+      background: url('download (6).jpg') no-repeat center center;
+      background-size: cover;
+      color: white;
+      height: 100vh;
+      position: relative;
+    }
+    .hero-overlay {
+      background-color: rgba(0, 0, 0, 0.5);
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 15px;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+    .icon-box i {
+      font-size: 2.5rem;
+      color: #0d6efd;
+    }
+    footer {
+      background-color: #0d6efd;
+      color: white;
+    }
+    img{
+        width: 500px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Bright Future School</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#programs">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-overlay">
+      <div>
+        <h1>Welcome to Bright Future School</h1>
+        <p class="lead">Empowering Students for a Brighter Tomorrow</p>
+        <a href="#about" class="btn btn-outline-light btn-lg mt-3">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-6 text-primary my-3">About Our School</h2>
+      <div class="row" style="margin-top: 40px;">
+        <div class="col-md-6">
+          <p style="margin-right: 30px;">Bright Future School is committed to academic excellence and the holistic development of every student. With experienced teachers, modern classrooms, and a nurturing environment, we help students unlock their full potential.</p>
+        </div>
+        <div class="col-md-6">
+          <img src="./download (7).jpg" class="img-fluid rounded" alt="About us" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs Section -->
+  <section id="programs" class="bg-light py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Our Programs</h2>
+      <div class="row text-center">
+        <div class="col-md-4 mb-4 icon-box">
+          <i class="bi bi-book"></i>
+          <h4 class="mt-3">Academic Excellence</h4>
+          <p>Challenging curriculum for Grades 1–12 focused on core subjects and critical thinking.</p>
+        </div>
+        <div class="col-md-4 mb-4 icon-box">
+          <i class="bi bi-music-note-beamed"></i>
+          <h4 class="mt-3">Arts & Music</h4>
+          <p>Programs that develop creativity in music, visual arts, and performance.</p>
+        </div>
+        <div class="col-md-4 mb-4 icon-box">
+          <i class="bi bi-trophy"></i>
+          <h4 class="mt-3">Sports & Leadership</h4>
+          <p>Activities that promote teamwork, health, and leadership development.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Get in Touch</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Student/Parent Name</label>
+              <input type="text" class="form-control" id="name" required />
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="email" required />
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Your Message</label>
+              <textarea class="form-control" id="message" rows="4" required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Send Inquiry</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 text-center">
+    <div class="container">
+      <p class="mb-0">&copy; 2025 Bright Future School. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
